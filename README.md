@@ -1,4 +1,4 @@
-# Aditya Raj Upadhyay – Cybersecurity Portfolio
+Cybersecurity Portfolio
 
 Entry-level Penetration Tester with hands-on experience in web and network security testing through labs and CTF environments. Certified CEH v13 and eJPT v2, with practical exposure to reconnaissance, exploitation, privilege escalation, and post-exploitation. Strong understanding of OWASP Top 10 and structured penetration testing methodologies.
 
