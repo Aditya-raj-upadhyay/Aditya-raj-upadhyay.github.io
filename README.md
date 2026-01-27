@@ -101,8 +101,8 @@ and Nmap. Certified CEH v13 and eJPT v2.
 
 ## 🧠 Core Competencies
 - Network Protocol Analysis  
-- Exploit Development (Fundamentals)  
-- Active Directory (Basic)  
+- Exploit Development   
+- Active Directory (Basics)  
 - Security Automation  
 - Incident Response Fundamentals  
 - Threat Intelligence  
