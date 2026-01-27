@@ -30,8 +30,7 @@ and Nmap. Certified CEH v13 and eJPT v2.
 ## 🧪 Hands-on Projects & Labs
 
 ### 🔹 Internal Penetration Testing Lab – DC-2
-🔗 GitHub Repository:  
-https://github.com/aditya-raj-upadhyay/github.com-aditya-raj-upadhyay-dc2-writeup
+🔗 GitHub Repository: https://github.com/Aditya-raj-upadhyay/github.com-aditya-raj-upadhyay-dc2-writeup
 
 - Conducted reconnaissance and service enumeration  
 - Performed web application enumeration and exploitation  
